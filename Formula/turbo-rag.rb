@@ -1,7 +1,7 @@
 class TurboRag < Formula
   desc "Per-user semantic source-code index, wrapping turbovec"
   homepage "https://github.com/abhijit-s/turbo-rag"
-  version "0.47.2"
+  version "0.47.3"
   license "Apache-2.0"
 
   # launchd is macOS-only; refuse cleanly on Linuxbrew rather than
@@ -20,9 +20,9 @@ class TurboRag < Formula
   # docs/releasing.md in github.com/abhijit-s/turbo-rag for the build steps.
   on_macos do
     on_arm do
-      url "https://github.com/abhijit-s/homebrew-tap/releases/download/turbo-rag-v0.47.2/turbo-rag-0.47.2-bundle-macos-arm64.tar.gz"
+      url "https://github.com/abhijit-s/homebrew-tap/releases/download/turbo-rag-v0.47.3/turbo-rag-0.47.3-bundle-macos-arm64.tar.gz"
       # sha256 is set by scripts/release/bump-formula.sh at release time.
-      sha256 "3ad5d9c9c8dbb9cf1ae5dd93672d10525a76261bba2b1fc456ab185a5c4b4466"
+      sha256 "bc953de6a95700e83feb0837d7e6618ada282f5829f3d400e4b9a9ae34b7e0a1"
     end
   end
 
